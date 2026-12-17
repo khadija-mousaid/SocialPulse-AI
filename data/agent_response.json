@@ -1,0 +1,230 @@
+{
+    "executive_summary": "Analysis of 149 feedback entries reveals an almost even split between positive (33.56%), neutral (30.87%), and negative (35.57%) sentiment. Food quality is the most discussed topic with high satisfaction on freshness and taste, but operational friction—notably ordering/payment platform bugs, delivery delays during lunch hours, missing items, and portion-to-price perception—poses immediate risks to customer retention. Significant unmet demand exists for vegetarian/vegan options, transparent allergen information, and recurring subscription plans.",
+    "key_insights": [
+        {
+            "insight_id": "INS001",
+            "title": "Platform and Checkout Technical Friction",
+            "observation": "Multiple customers report checkout errors, payment rejections, broken website links, and account creation failures with local phone numbers.",
+            "interpretation": "Technical glitches at the point of ordering directly cause cart abandonment and lost revenue from motivated buyers.",
+            "evidence": [
+                {
+                    "comment_id": "C023",
+                    "comment_text": "Le site ne marche pas quand j'essaie de valider ma commande."
+                },
+                {
+                    "comment_id": "C074",
+                    "comment_text": "Je ne comprends pas pourquoi ma carte est refusée uniquement sur votre site."
+                },
+                {
+                    "comment_id": "C107",
+                    "comment_text": "Je n'arrive pas à créer un compte avec mon numéro marocain."
+                },
+                {
+                    "comment_id": "C114",
+                    "comment_text": "Je n'ai pas reçu de confirmation après le paiement."
+                }
+            ],
+            "business_impact": "Direct revenue loss and increased customer acquisition cost due to drop-offs during ordering.",
+            "confidence": "high"
+        },
+        {
+            "insight_id": "INS002",
+            "title": "Portion Size and Price-to-Value Disparity",
+            "observation": "Customers repeatedly comment that portion sizes are smaller than expected based on promotional photos and price point.",
+            "interpretation": "There is a gap between visual marketing and actual product delivery, leading to perceptions of low value for money despite good taste.",
+            "evidence": [
+                {
+                    "comment_id": "C004",
+                    "comment_text": "Le prix est un peu élevé pour la quantité."
+                },
+                {
+                    "comment_id": "C008",
+                    "comment_text": "Les portions sont petites, surtout pour le prix."
+                },
+                {
+                    "comment_id": "C025",
+                    "comment_text": "Les photos donnent envie, mais le plat reçu était moins généreux."
+                },
+                {
+                    "comment_id": "C037",
+                    "comment_text": "Not bad, but I expected a bigger portion."
+                }
+            ],
+            "business_impact": "Reduced repeat order rates and negative word-of-mouth among cost-conscious office workers.",
+            "confidence": "high"
+        },
+        {
+            "insight_id": "INS003",
+            "title": "Order Accuracy and Delivery Timing Failures",
+            "observation": "Reports indicate missing items in orders and delivery delays coinciding with the lunch hour window.",
+            "interpretation": "Fulfillment and dispatch bottlenecks during peak lunch hours degrade customer trust when punctuality is critical.",
+            "evidence": [
+                {
+                    "comment_id": "C014",
+                    "comment_text": "J'ai commandé deux fois et les deux fois il manquait un article."
+                },
+                {
+                    "comment_id": "C044",
+                    "comment_text": "Commande passée à 12h15, reçue à 13h05. Un peu long pour le déjeuner."
+                },
+                {
+                    "comment_id": "C072",
+                    "comment_text": "Très déçue, la commande est arrivée après ma pause déjeuner."
+                },
+                {
+                    "comment_id": "C079",
+                    "comment_text": "هاد المرة وصلني الطلب ناقص، عافاكم راجعو الطلبات قبل الإرسال."
+                }
+            ],
+            "business_impact": "High churn risk for recurring lunch customers who depend on strict break schedules.",
+            "confidence": "high"
+        },
+        {
+            "insight_id": "INS004",
+            "title": "Information Gap on Allergens and Dietary Needs",
+            "observation": "Customers express concerns regarding the absence of clear allergen indicators, gluten-free choices, and vegetarian options.",
+            "interpretation": "Lack of clear nutritional and allergen metadata excludes health-conscious and allergic customers from safely ordering.",
+            "evidence": [
+                {
+                    "comment_id": "C046",
+                    "comment_text": "Je suis allergique aux arachides, comment vérifier les allergènes ?"
+                },
+                {
+                    "comment_id": "C060",
+                    "comment_text": "Le choix est limité pour les personnes qui ne mangent pas de viande."
+                },
+                {
+                    "comment_id": "C096",
+                    "comment_text": "Il faudrait proposer plus de plats sans gluten."
+                },
+                {
+                    "comment_id": "C105",
+                    "comment_text": "Le menu est sympa, mais il manque les allergènes sur la page de commande."
+                }
+            ],
+            "business_impact": "Liability risks associated with undeclared allergens and self-exclusion of niche dietary demographics.",
+            "confidence": "medium"
+        },
+        {
+            "insight_id": "INS005",
+            "title": "Packaging Quality and Food Safety Incident",
+            "observation": "Spills and container opening were reported, along with a severe contamination report of plastic inside food.",
+            "interpretation": "Packaging durability needs reinforcement during transit, and kitchen assembly controls must prevent foreign object contamination.",
+            "evidence": [
+                {
+                    "comment_id": "C018",
+                    "comment_text": "Le packaging est joli mais il y avait beaucoup de plastique."
+                },
+                {
+                    "comment_id": "C041",
+                    "comment_text": "Le repas était bon mais le contenant s'est ouvert dans le sac."
+                },
+                {
+                    "comment_id": "C048",
+                    "comment_text": "J'ai trouvé un morceau de plastique dans ma salade. Très déçue."
+                },
+                {
+                    "comment_id": "C121",
+                    "comment_text": "Le goût est bon mais la sauce était renversée dans le sac."
+                }
+            ],
+            "business_impact": "Severe brand reputation damage, potential health safety violations, and refund expenses.",
+            "confidence": "high"
+        }
+    ],
+    "recommendations": [
+        {
+            "recommendation_id": "REC001",
+            "title": "Resolve Platform Authentication and Payment Gateway Bugs",
+            "action": "Audit checkout errors, enable local Moroccan phone number verification, and provide clear payment failure notifications.",
+            "reason": "Direct checkout failures prevent completed transactions and degrade user trust.",
+            "priority": "high",
+            "related_insights": [
+                "INS001"
+            ],
+            "expected_benefit": "Immediate increase in conversion rate and reduction in cart abandonment.",
+            "human_decision": "pending"
+        },
+        {
+            "recommendation_id": "REC002",
+            "title": "Implement Pre-Dispatch Checklist and Packaging Seal Review",
+            "action": "Introduce a mandatory double-check protocol for bag contents (drinks/sides) and switch to spill-resistant lid mechanisms.",
+            "reason": "Repeated missing items and container leaks damage the brand at the final touchpoint.",
+            "priority": "high",
+            "related_insights": [
+                "INS003",
+                "INS005"
+            ],
+            "expected_benefit": "Decrease in refund requests, reduced food waste, and higher delivery satisfaction.",
+            "human_decision": "pending"
+        },
+        {
+            "recommendation_id": "REC003",
+            "title": "Publish Allergen Badges and Dietary Filters Online",
+            "action": "Add explicit allergen tags (peanuts, gluten, dairy) and macronutrient values to every item on the menu and checkout page.",
+            "reason": "Multiple customers cited safety concerns and friction when trying to identify suitable meals.",
+            "priority": "medium",
+            "related_insights": [
+                "INS004"
+            ],
+            "expected_benefit": "Regulatory compliance, improved consumer trust, and broader accessibility for special diets.",
+            "human_decision": "pending"
+        },
+        {
+            "recommendation_id": "REC004",
+            "title": "Calibrate Portion Expectations and Offer Sizing Options",
+            "action": "Align marketing imagery with realistic serving sizes, specify weight/volume indicators, and test small vs. regular size options.",
+            "reason": "Addressing portion perception lowers friction regarding pricing and improves perceived value.",
+            "priority": "medium",
+            "related_insights": [
+                "INS002"
+            ],
+            "expected_benefit": "Reduced complaints regarding quantity and enhanced value perception.",
+            "human_decision": "pending"
+        }
+    ],
+    "opportunities": [
+        {
+            "title": "Weekly Subscription Meal Plans",
+            "description": "Launch a pre-scheduled weekly lunch subscription targeting working professionals.",
+            "supporting_evidence": [
+                "C033",
+                "C102"
+            ]
+        },
+        {
+            "title": "Expanded Plant-Based and Moroccan Healthy Line",
+            "description": "Introduce localized healthy Moroccan dishes and structured high-protein vegetarian bowls.",
+            "supporting_evidence": [
+                "C010",
+                "C011",
+                "C027",
+                "C049",
+                "C142"
+            ]
+        },
+        {
+            "title": "Multi-Tier Portion Sizing",
+            "description": "Provide small and large/standard meal options with clear portion sizing to cater to both light lunches and bigger appetites.",
+            "supporting_evidence": [
+                "C054",
+                "C066",
+                "C111"
+            ]
+        },
+        {
+            "title": "Eco-Friendly Packaging Transition",
+            "description": "Reduce single-use plastic in favor of recyclable or compostable materials demanded by environmentally conscious customers.",
+            "supporting_evidence": [
+                "C018",
+                "C131"
+            ]
+        }
+    ],
+    "data_limitations": [
+        "The dataset is synthetic, which may not capture full nuances or true operational distributions of real-world ordering behavior.",
+        "Keyword-based topic and issue counts may exhibit false positives and false negatives.",
+        "Only a subset of the 149 comments are detailed in the topic, issue, and customer needs breakdown, limiting statistical granularity across all records."
+    ],
+    "human_review_required": true
+}

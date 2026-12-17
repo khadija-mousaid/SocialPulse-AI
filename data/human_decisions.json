@@ -1,0 +1,20 @@
+{
+    "REC001": {
+        "decision": "approved",
+        "review_comment": "This recommendation is relevant.",
+        "edited_action": null,
+        "reviewed_at": "2026-12-17T14:36:25.481345+00:00"
+    },
+    "REC002": {
+        "decision": "rejected",
+        "review_comment": "The proposed solution needs further evaluation.",
+        "edited_action": null,
+        "reviewed_at": "2026-12-17T14:38:55.661572+00:00"
+    },
+    "REC003": {
+        "decision": "edited",
+        "review_comment": "The original recommendation is relevant, but the proposed implementation needs more detail.",
+        "edited_action": "Add clear allergen labels to every menu item and introduce dietary filters to help customers identify suitable meals.",
+        "reviewed_at": "2026-12-17T14:41:32.545735+00:00"
+    }
+}
