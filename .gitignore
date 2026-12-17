@@ -5,3 +5,7 @@ __pycache__/
 .vscode/
 .idea/
 data/real/
+
+.env.*
+!.env.example
+.streamlit/secrets.toml
